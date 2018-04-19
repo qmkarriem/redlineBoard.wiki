@@ -16,12 +16,14 @@ If in a red space, check all the immediately adjacent spaces.
 If there are adjacent yellow spaces, move toward one of them at random (no “intentional” motion directly from red to green)
 The agents often collide while moving. Each has an acceleration value that they apply in a given direction (changing directions), but collisions with other agents change their trajectories (i.e. agents in green spaces can potentially be bumped into a red space). Due to some bugs that need to be worked out, agents sometimes get stuck together, and occasionally stay still even when better options are available. Additionally, the agents often cluster at the boundaries of spaces, causing erratic behaviors.
 
-Languages and Tools
+**Languages and Tools**
+
 Visualization, Movement, Collisions & Interaction: Processing
 AI Search Trees and Path Determination: Python
 (Stretch Goal) Agent Training / Learning: Tensorflow
 
-Specifications / Proposed Changes
+**Specifications / Proposed Changes**
+
 Update the collision detection to reduce agent “stickiness” bug
 Ensure that when objects/agents collide, they separate according to their relation momentum and direction
 Consider multiplying the effect of a collision to:
@@ -59,7 +61,8 @@ The model should attempt to account for (or even pursue) collisions that will re
 Training data will include starting value, some representation of the ‘decision’ made, and a delta value ascribed to that decision
 The AI decisions in the grid-based valuation model above will provide the initial training data sets, but the machine learning approach should ideally approach its own methods
 
-Deliverables / Questions to Engage
+**Deliverables / Questions to Engage**
+
 Commented / explained source code, identification of supporting libraries
 Documentation/description of development process & difficulties encountered
 Demonstration of the updated simulation & comparisons with previous version
