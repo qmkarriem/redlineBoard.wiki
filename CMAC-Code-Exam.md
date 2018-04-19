@@ -1,7 +1,7 @@
 Dates: April 19th — 22nd
 
 
-Project Description / Current Iteration
+**Project Description / Current Iteration**
 I started work on a multi-agent abstraction/simulation as a reflection on New Deal-era redlining practices. In the simulation (a randomized game board) a number of identical, autonomous agents attempt to move to the “best” available areas, with best following the Home Owner’s Loan Corporation’s investment guidelines. Green is most desirable, yellow is less so, and red is to be avoided. 
 
 Currently, the play space and initial placement of agents is randomly generated, and the game board can be interacted with via mouse clicks. A user can change the colors of specific spaces to observe changes in the agents’ collective behavior. 
